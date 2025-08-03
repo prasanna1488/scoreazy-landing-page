@@ -1,0 +1,54 @@
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+  background: #ffffff;
+  color: #333;
+}
+.hero {
+  background: #f0f8ff;
+  padding: 40px 20px;
+  text-align: center;
+}
+.hero-img {
+  width: 100%;
+  max-width: 600px;
+  height: auto;
+  margin-bottom: 20px;
+  border-radius: 12px;
+}
+.mentor-img {
+  width: 200px;
+  height: auto;
+  border-radius: 100px;
+  display: block;
+  margin: 0 auto 20px auto;
+}
+.cta-btn {
+  background: #00aaff;
+  padding: 12px 24px;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  display: inline-block;
+  margin-top: 20px;
+}
+section {
+  padding: 40px 20px;
+}
+h2 {
+  color: #005577;
+}
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #f8f8f8;
+  font-size: 0.9rem;
+}
+@media screen and (max-width: 600px) {
+  .hero h1 {
+    font-size: 1.8rem;
+  }
+}
